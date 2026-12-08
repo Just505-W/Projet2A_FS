@@ -1,5 +1,25 @@
 (kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 3f5ff91c-c23f-41b4-8880-056c758b679a)
+
   (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+
+  (lib_symbols
+  )
+
+
+  (rectangle (start 33.02 26.67) (end 101.6 80.01)
+    (stroke (width 0) (type default))
+    (fill (type none))
+    (uuid 1c2d382e-af6f-4f5b-8741-6de74e5c8de3)
+  )
+
+  (text "Carte Vitesse Formula Student" (at 186.69 190.5 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid f0db4d3b-3a3b-4bd6-9dea-db5f5bba1378)
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
 )
